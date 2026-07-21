@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile — Buttermax</title>
+  <meta name="description" content="About Buttermax — a design & technology studio crafting immersive, buttery-smooth digital experiences. Design study." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__count">00</div>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="nav__row">
+      <a href="index.html" class="brand" aria-label="Buttermax home">
+        <span class="brand__dot"></span> Buttermax
+      </a>
+      <button class="nav__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="profile.html">Profile</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="scroll-content">
+    <!-- intro -->
+    <section class="section wrap" style="padding-top:clamp(9rem,16vw,14rem)">
+      <p class="eyebrow" data-reveal>The studio</p>
+      <h1 class="statement mt-md reveal-lines" data-reveal
+          style="font-size:clamp(1.9rem,5.5vw,4.6rem);max-width:24ch">
+        We are <em>Buttermax</em> — a small studio obsessed with the feel
+        of the <span class="muted">web</span>.
+      </h1>
+    </section>
+
+    <!-- split about -->
+    <section class="section wrap">
+      <div class="split">
+        <div class="split__media" data-reveal>
+          <img src="assets/img/profile.svg" alt="Buttermax studio" loading="lazy" />
+        </div>
+        <div data-reveal data-reveal-delay="1">
+          <p class="eyebrow">Our approach</p>
+          <p class="mt-md">
+            Buttermax began as a side experiment between engineers and
+            designers who cared about one thing: how digital products
+            <em>feel</em> to touch, move and explore.
+          </p>
+          <p>
+            Today we partner with brands, artists and founders to build
+            immersive experiences — where WebGL, motion and thoughtful
+            interaction design meet obsessive polish.
+          </p>
+          <p>
+            Every project starts with a question: how do we make this
+            buttery-smooth? Then we don't stop until it is.
+          </p>
+          <div class="mt-md">
+            <a href="contact.html" class="tlink">
+              <span>Work with us</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- philosophy statement -->
+    <section class="section wrap">
+      <p class="statement reveal-lines" data-reveal>
+        Craft over <span class="muted">clutter.</span>
+        Feeling over <span class="muted">features.</span>
+        <em>Smooth</em> over everything.
+      </p>
+    </section>
+
+    <!-- capabilities -->
+    <section class="section wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow" data-reveal>What we do</p>
+          <h2 class="mt-sm" data-reveal>Services</h2>
+        </div>
+      </div>
+      <div class="caps">
+        <article class="cap" data-reveal>
+          <span class="cap__num">01</span>
+          <div><h3>Creative Development</h3><p>WebGL, GLSL shaders and performant front-end engineering.</p></div>
+        </article>
+        <article class="cap" data-reveal data-reveal-delay="1">
+          <span class="cap__num">02</span>
+          <div><h3>Motion &amp; Interaction</h3><p>Scroll choreography, transitions and tactile micro-interactions.</p></div>
+        </article>
+        <article class="cap" data-reveal data-reveal-delay="2">
+          <span class="cap__num">03</span>
+          <div><h3>Art Direction</h3><p>Visual systems, 3D direction and brand worlds that stand out.</p></div>
+        </article>
+        <article class="cap" data-reveal>
+          <span class="cap__num">04</span>
+          <div><h3>Product Design</h3><p>End-to-end UX for immersive, story-driven products.</p></div>
+        </article>
+        <article class="cap" data-reveal data-reveal-delay="1">
+          <span class="cap__num">05</span>
+          <div><h3>Prototyping</h3><p>Fast, high-fidelity R&amp;D to de-risk the bold ideas.</p></div>
+        </article>
+        <article class="cap" data-reveal data-reveal-delay="2">
+          <span class="cap__num">06</span>
+          <div><h3>Consulting</h3><p>Performance, rendering and interaction audits for teams.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- stats -->
+    <section class="section--tight wrap">
+      <div class="stats">
+        <div data-reveal><div class="stat__num">2019</div><div class="stat__label">Founded</div></div>
+        <div data-reveal data-reveal-delay="1"><div class="stat__num">12</div><div class="stat__label">Humans</div></div>
+        <div data-reveal data-reveal-delay="2"><div class="stat__num">18</div><div class="stat__label">Awards</div></div>
+        <div data-reveal data-reveal-delay="3"><div class="stat__num">4</div><div class="stat__label">Continents</div></div>
+      </div>
+    </section>
+
+    <!-- recognition marquee -->
+    <div class="marquee" data-speed="0.5" data-dir="-1">
+      <div class="marquee__track">
+        <span class="fill">Awwwards</span><span class="dot">●</span>
+        <span>Site of the Day</span><span class="dot">●</span>
+        <span class="fill">FWA</span><span class="dot">●</span>
+        <span>CSS Design Awards</span><span class="dot">●</span>
+        <span class="fill">Webby</span><span class="dot">●</span>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta wrap">
+      <h2 data-reveal>Let's make something<br /><em>smooth</em>.</h2>
+      <div data-reveal data-reveal-delay="1">
+        <a href="contact.html" class="btn btn--solid">
+          <span class="btn__label">Start a project</span>
+          <span class="btn__arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div>
+            <div class="footer__brand">Butter<em>max</em></div>
+            <p class="muted mt-md" style="max-width:32ch">Your gateway to buttery-smooth digital experiences.</p>
+          </div>
+          <div>
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="profile.html">Profile</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Social</h4>
+            <ul>
+              <li><a href="contact.html">Instagram</a></li>
+              <li><a href="contact.html">X / Twitter</a></li>
+              <li><a href="contact.html">LinkedIn</a></li>
+              <li><a href="contact.html">Dribbble</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© <span data-year>2026</span> Buttermax — design study.</span>
+          <span>Made with care · Not affiliated with the original.</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
