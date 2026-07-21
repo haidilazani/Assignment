@@ -889,6 +889,19 @@ img { -webkit-user-drag: none; user-select: none; }
 }
 .reveal-lines.in .line > span { transform: none; }
 
+/* ------------------------------------------------------------------ *
+ *  Mobile refinements
+ * ------------------------------------------------------------------ */
+@media (max-width: 820px) {
+  .contact-hero {
+    min-height: auto;
+    padding-top: clamp(7rem, 22vw, 9rem);
+    padding-bottom: 1rem;
+  }
+  .hero { padding-bottom: clamp(4rem, 14vw, 6rem); }
+  .cta { padding-block: clamp(4rem, 16vw, 7rem); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition-duration: 0.01ms !important; }
   [data-reveal] { opacity: 1; transform: none; }
