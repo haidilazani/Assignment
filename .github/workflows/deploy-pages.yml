@@ -1,0 +1,48 @@
+name: Deploy to GitHub Pages
+
+# Publishes the static site to GitHub Pages.
+# One-time setup: repo Settings → Pages → "Build and deployment" →
+# Source → select "GitHub Actions". After that, every push to the
+# branches below (or a manual run) deploys automatically.
+
+on:
+  push:
+    branches:
+      - main
+      - master
+      - claude/buttermax-website-replica-zdfyfh
+  workflow_dispatch:
+
+# Least-privilege permissions required by the Pages deploy action.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow one concurrent deployment; newer runs supersede in-progress ones.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # The whole repo is the static site (index.html lives at root).
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
